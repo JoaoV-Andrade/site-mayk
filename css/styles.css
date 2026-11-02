@@ -1211,6 +1211,13 @@ em {
   margin-bottom: 24px;
 }
 
+.unidades__logo {
+  display: block;
+  width: clamp(200px, 40vw, 280px);
+  height: auto;
+  margin: 0 auto 18px;
+}
+
 .unidades__name {
   display: inline-flex;
   align-items: center;
@@ -1238,29 +1245,6 @@ em {
   background: var(--gold-soft);
   border: 1px solid var(--gold-line);
   color: var(--gold);
-}
-
-.unidades__soon {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  max-width: 640px;
-  margin: 0 auto;
-  padding: 56px 28px;
-  border: 1px dashed var(--gold-line);
-  border-radius: var(--radius-lg);
-  background: radial-gradient(ellipse at top, var(--gold-soft), transparent 70%);
-}
-
-.unidades__soon img {
-  width: 56px;
-  margin-bottom: 20px;
-}
-
-.unidades__soon p {
-  color: var(--text-2);
-  margin-bottom: 26px;
 }
 
 .section__cta {
