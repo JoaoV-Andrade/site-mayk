@@ -254,6 +254,16 @@ em {
   height: 36px;
 }
 
+.brand__logo {
+  width: auto;
+  height: 28px;
+  transition: height var(--ease);
+}
+
+.header.scrolled .brand__logo {
+  height: 24px;
+}
+
 .header__nav {
   display: none;
   align-items: center;
@@ -1376,6 +1386,13 @@ em {
   }
 }
 
+@media (max-width: 359px) {
+  .brand__logo,
+  .header.scrolled .brand__logo {
+    height: 20px;
+  }
+}
+
 
 /* ============================================================
    RESPONSIVE — TABLET (768px+)
@@ -1396,6 +1413,14 @@ em {
 
   .brand__mark {
     height: 48px;
+  }
+
+  .brand__logo {
+    height: 34px;
+  }
+
+  .header.scrolled .brand__logo {
+    height: 28px;
   }
 
   .section {
