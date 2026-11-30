@@ -158,6 +158,27 @@ em {
   color: var(--gold-light);
 }
 
+.btn--whatsapp {
+  background: #25D366;
+  color: #fff;
+  border: 1px solid transparent;
+  box-shadow: 0 6px 24px rgba(37, 211, 102, 0.22);
+}
+.btn--whatsapp:hover {
+  background: #1ebe5b;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 30px rgba(37, 211, 102, 0.35);
+}
+.btn--whatsapp:active {
+  transform: translateY(0);
+}
+
+.artistas__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
 
 /* ============================================================
    BADGE
@@ -1503,7 +1524,8 @@ em {
   }
 
   .hero__actions .btn,
-  .agende__actions .btn {
+  .agende__actions .btn,
+  .artistas__actions .btn {
     width: 100%;
   }
 
